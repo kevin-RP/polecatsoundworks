@@ -20,35 +20,18 @@
     .ambition-section p { max-width: 760px; margin: 0 auto 15px; line-height: 1.75; }
     .ambition-section .ambition-tagline { margin-top: 24px; color: #d6b36b; font-weight: 700; letter-spacing: .03em; }
     @media (max-width: 700px) { .ambition-section { padding: 54px 7%; } }
+    .valentine-section { padding: 72px 8%; background: #171615; border-top: 1px solid rgba(201,164,91,.3); border-bottom: 1px solid rgba(201,164,91,.3); }
+    .valentine-inner { max-width: 1080px; margin: 0 auto; text-align: center; }
+    .valentine-section h2 { color: #d6b36b; margin: 8px 0 18px; }
+    .valentine-main-art { display: block; width: min(100%, 560px); max-height: 680px; object-fit: contain; margin: 28px auto; border-radius: 8px; }
+    .valentine-copy { max-width: 780px; margin: 0 auto; line-height: 1.75; }
+    .valentine-sample { display: flex; align-items: center; justify-content: center; gap: 26px; max-width: 680px; margin: 34px auto 0; padding: 20px; background: #22201c; border: 1px solid rgba(201,164,91,.35); border-radius: 10px; text-align: left; }
+    .valentine-sample img { width: 150px; height: 150px; object-fit: cover; border-radius: 6px; flex: 0 0 auto; }
+    .valentine-sample h3 { color: #d6b36b; margin: 0 0 8px; }
+    .valentine-sample audio { display: block; width: 100%; max-width: 390px; margin-top: 12px; }
+    .valentine-note { font-size: .92rem; opacity: .85; }
+    @media (max-width: 600px) { .valentine-section { padding: 52px 6%; } .valentine-sample { flex-direction: column; text-align: center; } .valentine-sample img { width: 125px; height: 125px; } }
 
-    .valentine-section {
-      padding: 76px 8%;
-      text-align: center;
-      background: linear-gradient(135deg, #211b1b 0%, #30221f 55%, #211b1b 100%);
-      border-top: 1px solid rgba(201, 164, 91, .35);
-      border-bottom: 1px solid rgba(201, 164, 91, .35);
-    }
-    .valentine-section .valentine-inner { max-width: 900px; margin: 0 auto; }
-    .valentine-section .valentine-artwork { display: block; width: min(100%, 390px); height: auto; margin: 22px auto 30px; border-radius: 8px; box-shadow: 0 12px 34px rgba(0, 0, 0, .32); }
-    .valentine-section h2, .valentine-section h3 { color: #d6b36b; }
-    .valentine-section h2 { margin: 10px 0 22px; }
-    .valentine-section p { max-width: 780px; margin: 0 auto 16px; line-height: 1.75; }
-    .valentine-section .valentine-choices {
-      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px;
-      max-width: 760px; margin: 28px auto; text-align: left;
-    }
-    .valentine-section .valentine-choice, .valentine-section .valentine-guarantee {
-      padding: 22px; border: 1px solid rgba(214, 179, 107, .38); border-radius: 10px;
-      background: rgba(0, 0, 0, .18);
-    }
-    .valentine-section .valentine-choice h3 { margin: 0 0 8px; }
-    .valentine-section .valentine-guarantee { max-width: 760px; margin: 28px auto; text-align: center; }
-    .valentine-section .valentine-guarantee strong { color: #f0cf87; }
-    .valentine-section .valentine-cta { margin-top: 24px; }
-    @media (max-width: 700px) {
-      .valentine-section { padding: 54px 7%; }
-      .valentine-section .valentine-choices { grid-template-columns: 1fr; }
-    }
   </style>
 </head>
 <body>
@@ -62,7 +45,7 @@
       <a href="#services">What we do</a>
       <a href="#vocals">Vocals & tracks</a>
       <a href="#work">Our work</a>
-      <a href="#valentines">Valentine's song</a>
+      <a href="#valentine">Valentine song</a>
       <a href="#contact" class="nav-cta">Get a quote</a>
     </nav>
   </header>
@@ -95,6 +78,29 @@
       </div>
     </section>
 
+
+    <section id="valentine" class="valentine-section">
+      <div class="valentine-inner">
+        <p class="eyebrow">A little something special for Valentine's Day</p>
+        <h2>A Valentine's song made just for your loved one</h2>
+        <img class="valentine-main-art" src="valentine-artwork.jpg" alt="Watercolour illustration of a romantic couple in Paris with Your Valentine lettering">
+        <div class="valentine-copy">
+          <p>Give someone you love a truly personal gift: an original, professionally recorded love song personalised with their name, inserted at carefully chosen points throughout the song.</p>
+          <p>Choose an experienced male or female vocalist, or make it even more personal by recording the name insertions in your own voice, with our help. Listen to the Emily example below to hear how a name can become part of the song.</p>
+          <p><strong>Our 100% satisfaction guarantee:</strong> We'll send you a clip of your personalised song first. You don't pay unless you're completely happy. Once you've approved it and made payment, we'll send you the full song to keep.</p>
+        </div>
+        <div class="valentine-sample">
+          <img src="emily-valentine.jpg" alt="Your Valentine artwork personalised with the name Emily">
+          <div>
+            <h3>Listen to the Emily example</h3>
+            <p class="valentine-note">Hear how the name Emily is included in the song.</p>
+            <audio controls preload="metadata"><source src="valentine-emily-sample.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio>
+          </div>
+        </div>
+        <p style="margin-top:26px"><a class="button primary" href="#contact">Register your interest</a></p>
+      </div>
+    </section>
+
     <section id="how-it-works" class="split-section">
       <div class="section-intro">
         <p class="eyebrow">A different kind of recording service</p>
@@ -114,38 +120,6 @@
         <p class="eyebrow">Our promise to you</p>
         <h2>100% satisfaction guaranteed</h2>
         <p>We want you to be completely happy with your finished song. If you’re not 100% satisfied with the result, <strong>you don’t have to pay.</strong></p>
-      </div>
-    </section>
-
-
-    <section id="valentines" class="valentine-section">
-      <div class="valentine-inner">
-        <p class="eyebrow">A special gift for Valentine's Day</p>
-        <img class="valentine-artwork" src="valentine-artwork.jpg" alt="Watercolour illustration of a couple embracing beside the River Seine in Paris, with the words Your Valentine">
-        <h2>A love song made just for your loved one</h2>
-        <p>Coming soon from Polecat Soundworks: a special original love song, already professionally recorded and ready to be personalised with the name of the person you love.</p>
-        <p>We'll add their name at several carefully chosen points in the song, creating a unique version that sounds as though it was made especially for them.</p>
-        <p><strong>Hear how it works first.</strong> Sample recordings featuring example names will let you hear how naturally the personalisation fits into the song.</p>
-        <div class="valentine-choices">
-          <div class="valentine-choice">
-            <h3>Choose an experienced vocalist</h3>
-            <p>Have the personalised song completed with an experienced male or female vocalist.</p>
-          </div>
-          <div class="valentine-choice">
-            <h3>Use your own voice</h3>
-            <p>Make it even more personal by recording the name insertions yourself, with our help.</p>
-          </div>
-        </div>
-        <div class="valentine-guarantee">
-          <p class="eyebrow">Our 100% satisfaction guarantee</p>
-          <h3>Hear your personalised song before you pay</h3>
-          <p>We'll send you a clip of your finished personalised song. <strong>You only pay if you're totally happy with what you hear.</strong> Once you've approved it and made payment, we'll send you the full song to keep.</p>
-        </div>
-        <p>Give them a Valentine's gift they'll be able to keep and listen to whenever they like.</p>
-        <div class="valentine-cta">
-          <a class="button primary" href="#contact">Register your interest</a>
-        </div>
-        <p class="ambition-tagline">Make Valentine's Day unforgettable.</p>
       </div>
     </section>
 
